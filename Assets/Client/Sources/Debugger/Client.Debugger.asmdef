@@ -1,0 +1,19 @@
+{
+    "name": "Client.Debugger",
+    "rootNamespace": "",
+    "references": [
+        "GUID:bcc75752368a72b4aba4043ea13b2a1a",
+        "GUID:4a580fa95f044433dbefa4d6e2a4ce9f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!RETAIL_BUILD"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

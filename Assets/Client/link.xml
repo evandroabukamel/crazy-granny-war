@@ -1,0 +1,15 @@
+<!-- 
+link.xml file sets all assemblies that should be preserved during builds, avoiding code stripping. 
+If you have code that might not be detected as reachable during the build, consider adding the assembly to this file.
+-->
+
+<linker>
+    <assembly fullname="Client" preserve="all"/>
+    
+    <assembly fullname="Wildlife.DeviceInfo" preserve="all" />
+    <assembly fullname="Wildlife.Persistency.Json" preserve="all"/>
+    <assembly fullname="Wildlife.Platform.API" preserve="all"/>
+    <assembly fullname="Wildlife.Platform.Core" preserve="all"/>
+    
+    <assembly fullname="Google.Protobuf" preserve="all"/>
+</linker>

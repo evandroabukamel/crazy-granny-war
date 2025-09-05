@@ -1,0 +1,57 @@
+{
+    "MonoBehaviour": {
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "",
+        "DrawableResources": [
+            {
+                "id": "notificon",
+                "type": 0,
+                "asset": {
+                    "fileID": 2800000,
+                    "guid": "43e5cb32576db457084e233305158830",
+                    "type": 3
+                }
+            }
+        ],
+        "Color": {
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0,
+            "a": 0.0
+        },
+        "_iOSNotificationSettingsValues": {
+            "_keys": [
+                "UnityNotificationRequestAuthorizationOnAppLaunch",
+                "UnityNotificationDefaultAuthorizationOptions",
+                "UnityAddRemoteNotificationCapability",
+                "UnityNotificationRequestAuthorizationForRemoteNotificationsOnAppLaunch",
+                "UnityRemoteNotificationForegroundPresentationOptions",
+                "UnityUseAPSReleaseEnvironment",
+                "UnityUseLocationNotificationTrigger"
+            ],
+            "_values": [
+                "True",
+                "7",
+                "False",
+                "False",
+                "-1",
+                "False",
+                "False"
+            ]
+        },
+        "_androidNotificationSettingsValues": {
+            "_keys": [
+                "UnityNotificationAndroidRescheduleOnDeviceRestart",
+                "UnityNotificationAndroidUseCustomActivity",
+                "UnityNotificationAndroidCustomActivityString"
+            ],
+            "_values": [
+                "True",
+                "True",
+                "com.unity3d.player.UnityPlayerActivity"
+            ]
+        }
+    }
+}

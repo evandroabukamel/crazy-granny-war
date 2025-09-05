@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf28356d53e4517983ff2df94f21190, type: 3}
+  m_Name: AudioBank
+  m_EditorClassIdentifier: 
+  soundPools:
+  - key: sfx_collect
+    clips:
+    - {fileID: 8300000, guid: 50226d123a12e46d595ba7c4c202da96, type: 3}
+  - key: sfx_cat_impact
+    clips:
+    - {fileID: 8300000, guid: bdc079583cf27485cb3adf3d57f9aed0, type: 3}
+  - key: sfx_throw
+    clips:
+    - {fileID: 8300000, guid: fc6139d4082acbf439b75099541b7026, type: 3}
+  - key: sfx_cat_explosion
+    clips:
+    - {fileID: 8300000, guid: 5c87e539db54f4556b872ac018a8d57a, type: 3}
+  musics:
+    _serializedList:
+    - Key: music_gameplay
+      Value: {fileID: 8300000, guid: 3b21931803482465f873f9a4621990ba, type: 3}
+    - Key: music_menu
+      Value: {fileID: 8300000, guid: ac81e521cc4fffd4cb560d4ddc70d306, type: 3}
+  sounds:
+    _serializedList:
+    - Key: sfx_button_press
+      Value: {fileID: 8300000, guid: 21d2dd36629bf406daad2064370e68fe, type: 3}
+    - Key: sfx_button_rollover
+      Value: {fileID: 8300000, guid: 08b21a5c0723e41c293613e9d37f9902, type: 3}
